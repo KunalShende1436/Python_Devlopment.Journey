@@ -11,7 +11,7 @@ for i in range(0,m):
 def star_upper_triangle(matrix1):
     for i in range(0,m):
         for j in range(0,n):
-            if j <= i:
+            if j >= i:
                 print(matrix1[i][j] , end=" ")
             else:
                 print("*", end=" ")     
