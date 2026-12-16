@@ -3,9 +3,8 @@ rows = len(mat)
 cols = len(mat[0])
 for i in range(rows):
     for j in range(cols):
-        if i + j == 2:
+        if i + j == rows-1:
             print("*",end= " ")
         else:
             print(mat[i][j],end= " ")
     print()            
-print("Diagonal of the Matrix : ",mat) 
